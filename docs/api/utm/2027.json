@@ -1,0 +1,19 @@
+{
+ "codigo": "utm",
+ "nombre": "UTM, UTA e IPC",
+ "unidad_medida": "Pesos (UTM, UTA), puntos y porcentaje (IPC)",
+ "anio": 2027,
+ "fuente": "https://www.sii.cl/valores_y_fechas/utm/utm2027.htm",
+ "actualizado": "2026-12-07T23:01:35-03:00",
+ "serie": [
+  {
+   "mes": 1,
+   "utm": 73239.0,
+   "uta": 878868.0,
+   "ipc": null,
+   "ipc_variacion_mensual": null,
+   "ipc_variacion_acumulada": null,
+   "ipc_variacion_12_meses": null
+  }
+ ]
+}

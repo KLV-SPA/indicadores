@@ -4,7 +4,7 @@
  "unidad_medida": "Pesos (UTM, UTA), puntos y porcentaje (IPC)",
  "anio": 2026,
  "fuente": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
- "actualizado": "2026-11-06T16:25:24-03:00",
+ "actualizado": "2026-12-07T23:01:35-03:00",
  "serie": [
   {
    "mes": 12,
@@ -19,10 +19,10 @@
    "mes": 11,
    "utm": 72440.0,
    "uta": 869280.0,
-   "ipc": null,
-   "ipc_variacion_mensual": null,
-   "ipc_variacion_acumulada": null,
-   "ipc_variacion_12_meses": null
+   "ipc": 114.77,
+   "ipc_variacion_mensual": 0.6,
+   "ipc_variacion_acumulada": 5.0,
+   "ipc_variacion_12_meses": 4.8
   },
   {
    "mes": 10,

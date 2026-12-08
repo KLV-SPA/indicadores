@@ -2,7 +2,7 @@
  "nombre": "Indicadores KLV",
  "descripcion": "Valores y fechas del SII como JSON, actualizados a diario.",
  "fuente": "https://www.sii.cl/valores_y_fechas/index_valores_y_fechas.html",
- "actualizado": "2026-12-03T12:04:50-03:00",
+ "actualizado": "2026-12-07T23:01:35-03:00",
  "endpoints": {
   "hoy": "hoy.json",
   "uf": "uf.json",
@@ -63,7 +63,8 @@
     "2023": "utm/2023.json",
     "2024": "utm/2024.json",
     "2025": "utm/2025.json",
-    "2026": "utm/2026.json"
+    "2026": "utm/2026.json",
+    "2027": "utm/2027.json"
    }
   }
  },
