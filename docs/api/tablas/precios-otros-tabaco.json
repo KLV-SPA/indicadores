@@ -2,7 +2,7 @@
  "slug": "precios-otros-tabaco",
  "nombre": "Base de precios de venta final de otros productos de tabaco",
  "fuente": "https://www.sii.cl/valores_y_fechas/otros_valores/otros_productos_tabaco.html",
- "actualizado": "2026-12-02T07:55:23-03:00",
+ "actualizado": "2026-12-12T02:52:59-03:00",
  "tablas": [
   {
    "titulo": "Base de Precios de Venta Final de Puros, puritos y tiparillos",
@@ -79,6 +79,24 @@
      "25",
      "UNIDADES",
      "137.500"
+    ],
+    [
+     "BELLAS ARTES",
+     "NATURAL ROBUSTO",
+     "CAJA",
+     "PUROS",
+     "20",
+     "UNIDADES",
+     "5.800"
+    ],
+    [
+     "BELLAS ARTES",
+     "MADURO SHORT CHURCHILL",
+     "CAJA",
+     "PUROS",
+     "20",
+     "UNIDADES",
+     "5.800"
     ],
     [
      "BOLÍVAR",
@@ -430,6 +448,15 @@
      "6",
      "UNIDADES",
      "1.700"
+    ],
+    [
+     "DÍAS DE GLORIA",
+     "ROBUSTO",
+     "Caja",
+     "Puros",
+     "20",
+     "unidades",
+     "5.900"
     ],
     [
      "DIPLOMÁTICOS",
@@ -988,6 +1015,51 @@
      "25",
      "UNIDADES",
      "12.000"
+    ],
+    [
+     "NEW WORLD OSCURO",
+     "ROBUSTO",
+     "Caja",
+     "Puros",
+     "21",
+     "unidades",
+     "5.100"
+    ],
+    [
+     "NEW WORLD OSCURO",
+     "BELICOSO",
+     "Caja",
+     "Puros",
+     "21",
+     "unidades",
+     "4.900"
+    ],
+    [
+     "NEW WORLD PURO ESPECIAL",
+     "SHORT CHURCHILL",
+     "Caja",
+     "Puros",
+     "20",
+     "unidades",
+     "5.200"
+    ],
+    [
+     "NEW WORLD PURO ESPECIAL",
+     "ROBUSTO",
+     "Caja",
+     "Puros",
+     "20",
+     "unidades",
+     "5.500"
+    ],
+    [
+     "NEW WORLD CAMEROON",
+     "SHORT ROBUSTO",
+     "Caja",
+     "Puros",
+     "20",
+     "unidades",
+     "3.600"
     ],
     [
      "OPERA",
