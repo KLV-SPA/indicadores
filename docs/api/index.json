@@ -2,7 +2,7 @@
  "nombre": "Indicadores KLV",
  "descripcion": "Valores y fechas del SII como JSON, actualizados a diario.",
  "fuente": "https://www.sii.cl/valores_y_fechas/index_valores_y_fechas.html",
- "actualizado": "2026-12-16T18:04:54-03:00",
+ "actualizado": "2026-12-17T14:55:41-03:00",
  "endpoints": {
   "hoy": "hoy.json",
   "uf": "uf.json",
@@ -131,7 +131,7 @@
    "nombre": "Fondo de Estabilización de Precios del Petróleo",
    "url": "tablas/petroleo-fepp.json",
    "fuente": "https://www.sii.cl/valores_y_fechas/petroleo/petro2026.htm",
-   "tablas": 50
+   "tablas": 51
   },
   {
    "slug": "mepco",

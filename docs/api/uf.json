@@ -2,8 +2,12 @@
  "codigo": "uf",
  "nombre": "Unidad de fomento (UF)",
  "unidad_medida": "Pesos",
- "actualizado": "2026-12-16T02:57:30-03:00",
+ "actualizado": "2026-12-17T14:55:41-03:00",
  "serie": [
+  {
+   "fecha": "2026-12-17",
+   "valor": 41566.06
+  },
   {
    "fecha": "2026-12-16",
    "valor": 41558.04
@@ -123,10 +127,6 @@
   {
    "fecha": "2026-11-17",
    "valor": 41350.42
-  },
-  {
-   "fecha": "2026-11-16",
-   "valor": 41343.55
   }
  ]
 }

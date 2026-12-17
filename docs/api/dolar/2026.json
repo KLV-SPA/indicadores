@@ -4,8 +4,32 @@
  "unidad_medida": "Pesos",
  "anio": 2026,
  "fuente": "https://www.sii.cl/valores_y_fechas/dolar/dolar2026.htm",
- "actualizado": "2026-12-10T00:03:51-03:00",
+ "actualizado": "2026-12-17T14:55:41-03:00",
  "serie": [
+  {
+   "fecha": "2026-12-17",
+   "valor": 1009.79
+  },
+  {
+   "fecha": "2026-12-16",
+   "valor": 1023.86
+  },
+  {
+   "fecha": "2026-12-15",
+   "valor": 1030.7
+  },
+  {
+   "fecha": "2026-12-14",
+   "valor": 1031.2
+  },
+  {
+   "fecha": "2026-12-11",
+   "valor": 1029.09
+  },
+  {
+   "fecha": "2026-12-10",
+   "valor": 1024.18
+  },
   {
    "fecha": "2026-12-09",
    "valor": 1028.39
