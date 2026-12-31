@@ -2,8 +2,23 @@
  "slug": "petroleo-fepp",
  "nombre": "Fondo de Estabilización de Precios del Petróleo",
  "fuente": "https://www.sii.cl/valores_y_fechas/petroleo/petro2026.htm",
- "actualizado": "2026-12-23T16:00:11-03:00",
+ "actualizado": "2026-12-31T16:51:52-03:00",
  "tablas": [
+  {
+   "titulo": "Diciembre",
+   "filas": [
+    [
+     "Vigencia desde: 31/Diciembre/2026",
+     "US$/m3 Impuesto",
+     "US$/m3 Crédito Fiscal"
+    ],
+    [
+     "Kerosene Doméstico",
+     "0",
+     "41,62"
+    ]
+   ]
+  },
   {
    "titulo": "Diciembre",
    "filas": [
