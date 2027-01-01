@@ -1,27 +1,22 @@
 {
- "fecha": "2026-12-31",
- "actualizado": "2026-12-31T16:51:52-03:00",
+ "fecha": "2027-01-01",
+ "actualizado": "2027-01-01T16:53:08-03:00",
  "uf": {
-  "fecha": "2026-12-31",
-  "valor": 41678.5
+  "fecha": "2027-01-01",
+  "valor": 41686.55
  },
  "dolar": {
   "fecha": "2026-12-24",
   "valor": 1017.05
  },
  "utm": {
-  "mes": "2026-12",
-  "valor": 72802.0
+  "mes": "2027-01",
+  "valor": 73239.0
  },
  "uta": {
-  "mes": "2026-12",
-  "valor": 873624.0
+  "mes": "2027-01",
+  "valor": 878868.0
  },
- "ipc": {
-  "mes": "2026-11",
-  "valor": 114.77,
-  "variacion_mensual": 0.6,
-  "variacion_12_meses": 4.8
- },
+ "ipc": null,
  "fuente": "https://www.sii.cl/valores_y_fechas/index_valores_y_fechas.html"
 }
